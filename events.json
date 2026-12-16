@@ -1,0 +1,31 @@
+{
+  "events": [
+    {
+      "id": "christmas",
+      "icon": "🎄",
+      "name": "The Christmas Roll",
+      "when": "All December",
+      "from": "12-01",
+      "to": "12-31",
+      "text": "Beat enemies anywhere for candy canes. 50 of them buys a roll, once an hour: in the Town Hall on Royal Island, or down Christmas Alley in the Town."
+    },
+    {
+      "id": "winter",
+      "icon": "❄️",
+      "name": "Winter",
+      "when": "Nov – Feb",
+      "from": "11-01",
+      "to": "02-29",
+      "text": "Winter blobbles are out in the wild, and the Winter Spin takes ice cubes (Winter Alley in the Town, or your backpack)."
+    },
+    {
+      "id": "evolution",
+      "icon": "🧬",
+      "name": "Evolution",
+      "when": "Nov",
+      "from": "11-01",
+      "to": "11-30",
+      "text": "Evolution blobbles are in the Amazing Machine."
+    }
+  ]
+}
